@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Otoo Rentals - Experience luxury on wheels with our car rental services.">
+    <meta name="keywords" content="car rental, luxury cars, self-drive, corporate packages">
+    <meta name="author" content="Otoo Rentals">
+    <title>Otoo Rentals</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="ASSETS/favicon.ico.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="ASSETS/navlogo.png" alt="Brand Logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link start-here" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Explore.html">Explore</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Download Our App.html">Download Our App</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-column">
+            <h1>EXPERIENCE LUXURY ON WHEELS.</h1>
+            <p>Discover Your desired destination with the rental car You prefer. Prepay & save up to 20%.</p>
+            <button type="button" class="btn btn-primary custom-btn">Learn More</button>
+        </div>
+    </section>
+
+            <!-- Explore Options Button -->
+            <div class="text-center mt-4">
+                <a href="#" class="btn btn-solid-primary">Explore Options +</a>
+            </div>
+        </div>
+    </section>
+     <section class="how-it-works">
+        <div class="container">
+            <h2 class="text-center mb-5">Otto Car Rental – How This Works</h2>
+            <div class="row">
+                <div class="col-md-3 col-sm-6">
+                    <div class="step-card">
+                        <i class="bi bi-car-front-fill step-icon"></i>
+                        <h3>Step 1: Select Car</h3>
+                        <p>Browse hundreds of options and choose the perfect ride for your trip.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="step-card">
+                        <i class="bi bi-person-check-fill step-icon"></i>
+                        <h3>Step 2: Verify Identity</h3>
+                        <p>Quick ID check to keep the platform safe and reliable.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="step-card">
+                        <i class="bi bi-credit-card-fill step-icon"></i>
+                        <h3>Step 3: Payment</h3>
+                        <p>Seamless checkout via MPESA or credit card.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="step-card">
+                        <i class="bi bi-check-circle-fill step-icon"></i>
+                        <h3>Step 4: Confirmation</h3>
+                        <p>Finalize the rental, sign the contract, and either pick up the car or meet your driver.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+   <script>
+    const rangeInput = document.getElementById('priceRange');
+    const rangeValue = document.getElementById('rangeValue');
+
+    rangeInput.addEventListener('input', () => {
+        const value = rangeInput.value;
+        rangeValue.textContent = `Selected: KSH ${value} - KSH ${value * 4}`;
+    });
+</script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

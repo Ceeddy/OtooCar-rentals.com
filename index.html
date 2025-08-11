@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Otoo Rentals - Experience luxury on wheels with our car rental services.">
+    <meta name="keywords" content="car rental, luxury cars, self-drive, corporate packages">
+    <meta name="author" content="Otoo Rentals">
+    <title>Otoo Rentals</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="ASSETS/favicon.ico.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="ASSETS/navlogo.png" alt="Brand Logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link start-here" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Explore.html">Explore</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Download Our App.html">Download Our App</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-column">
+            <h1>EXPERIENCE LUXURY ON WHEELS.</h1>
+            <p>Discover Your desired destination with the rental car You prefer. Prepay & save up to 20%.</p>
+            <button type="button" class="btn btn-primary custom-btn">Learn More</button>
+        </div>
+    </section>
+
+    <!-- Price Range Section -->
+    <section id="price-range">
+        <div class="container mt-5">
+            <h2 class="text-center mb-4">Choose Your Price Range</h2>
+            <!-- Price Range Filter -->
+            <div class="price-range text-center mb-4">
+                <label for="priceRange" class="form-label">Choose Your Price Range: KSH 0 - KSH 20,000</label>
+                <input type="range" class="form-range" id="priceRange" min="0" max="20000" step="1000" value="10000">
+                <div class="mt-2">
+                    <span id="rangeValue">Selected: KSH 4,000 - KSH 40,000</span>
+                </div>
+            </div>
+
+            <!-- Category Tabs -->
+            <ul class="nav justify-content-center category-nav mb-4" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="sedans-tab" data-bs-toggle="tab" data-bs-target="#sedans" type="button" role="tab">Sedans</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="Pickups-tab" data-bs-toggle="tab" data-bs-target="#Pickups" type="button" role="tab">Pickups</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="vintage-tab" data-bs-toggle="tab" data-bs-target="#vintage" type="button" role="tab">Vintage</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="suvs-tab" data-bs-toggle="tab" data-bs-target="#suvs" type="button" role="tab">SUVs</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="sports-tab" data-bs-toggle="tab" data-bs-target="#sports" type="button" role="tab">Sports</button>
+                </li>
+            </ul>
+
+            <!-- Car Cards -->
+            <div class="tab-content">
+                <!-- Sedans Tab -->
+                <div class="tab-pane fade show active" id="sedans" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="ASSETS/hire mark x.png" class="card-img-top" alt="Mark X Car">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Mark X</h5>
+                                    <p class="card-text">Manual | Petrol | 4</p>
+                                    <p class="card-text">KES 2,000 / day</p>
+                                    <a href="#" class="btn btn-primary">Reserve Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="ASSETS/hire mazda.png" class="card-img-top" alt="Mazda Atenza">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Mazda Atenza</h5>
+                                    <p class="card-text">Auto | Electric | 4</p>
+                                    <p class="card-text">KES 6,000 / day</p>
+                                    <a href="#" class="btn btn-primary">Reserve Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="ASSETS/rent subaru.jpg" class="card-img-top" alt="Subaru gs5">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Subaru gs5</h5>
+                                    <p class="card-text">Auto | Diesel | 4</p>
+                                    <p class="card-text">KES 5,000 / day</p>
+                                    <a href="#" class="btn btn-primary">Reserve Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pickups Tab -->
+                <div class="tab-pane fade" id="Pickups" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="ASSETS/hire hilux.png" class="card-img-top" alt="Toyota Hilux">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Toyota Hilux</h5>
+                                    <p class="card-text">Manual | Diesel | 4</p>
+                                    <p class="card-text">KES 8,000 / day</p>
+                                    <a href="#" class="btn btn-primary">Reserve Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="ASSETS/hire ford.png" class="card-img-top" alt="Ford Ranger">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Ford Ranger</h5>
+                                    <p class="card-text">Auto | Diesel | 4</p>
+                                    <p class="card-text">KES 9,000 / day</p>
+                                    <a href="#" class="btn btn-primary">Reserve Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="ASSETS/hire-isuzu.png" class="card-img-top" alt="Isuzu D-Max">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Isuzu D-Max</h5>
+                                    <p class="card-text">Manual | Diesel | 4</p>
+                                    <p class="card-text">KES 7,500 / day</p>
+                                    <a href="#" class="btn btn-primary">Reserve Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vintage Tab -->
+                <div class="tab-pane fade" id="vintage" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="ASSETS/hire-1931 Ford 5.png" class="card-img-top" alt="1931 Ford 5 Window Coupe">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">1931 Ford 5 Window Coupe</h5>
+                                    <p class="card-text">Manual | Petrol | 2</p>
+                                    <p class="card-text">KES 15,000 / day</p>
+                                    <a href="#" class="btn btn-primary">Reserve Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="ASSETS/Hire-1931 Ford Model.png" class="card-img-top" alt="1931 Ford Model A Roadster">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">1931 Ford Model A Roadster</h5>
+                                    <p class="card-text">Manual | Petrol | 2</p>
+                                    <p class="card-text">KES 18,000 / day</p>
+                                    <a href="#" class="btn btn-primary">Reserve Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="ASSETS/Hire-1931 Ford Model A Deluxe Roadster.png" class="card-img-top" alt="1931 Ford Model A Deluxe Roadster">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">1931 Ford Model A Deluxe Roadster</h5>
+                                    <p class="card-text">Manual | Petrol | 2</p>
+                                    <p class="card-text">KES 20,000 / day</p>
+                                    <a href="#" class="btn btn-primary">Reserve Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SUVs Tab -->
+                <div class="tab-pane fade" id="suvs" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="ASSETS/hire-prado.png" class="card-img-top" alt="Toyota Prado">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Toyota Prado</h5>
+                                    <p class="card-text">Auto | Diesel | 7</p>
+                                    <p class="card-text">KES 12,000 / day</p>
+                                    <a href="#" class="btn btn-primary">Reserve Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="ASSETS/hire-landcruiser.png" class="card-img-top" alt="Land Cruiser">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Land Cruiser</h5>
+                                    <p class="card-text">Auto | Diesel | 7</p>
+                                    <p class="card-text">KES 15,000 / day</p>
+                                    <a href="#" class="btn btn-primary">Reserve Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="ASSETS/hire-range rover.png" class="card-img-top" alt="Range Rover">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Range Rover</h5>
+                                    <p class="card-text">Auto | Diesel | 5</p>
+                                    <p class="card-text">KES 18,000 / day</p>
+                                    <a href="#" class="btn btn-primary">Reserve Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sports Tab -->
+                <div class="tab-pane fade" id="sports" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="ASSETS/hire-c63.png" class="card-img-top" alt="AMG C63">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">AMG C63</h5>
+                                    <p class="card-text">Auto | Petrol | 2</p>
+                                    <p class="card-text">KES 50,000 / day</p>
+                                    <a href="#" class="btn btn-primary">Reserve Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="ASSETS/Hire-skyline.png" class="card-img-top" alt="skyline">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Nissan Skyline</h5>
+                                    <p class="card-text">Auto | Petrol | 2</p>
+                                    <p class="card-text">KES 55,000 / day</p>
+                                    <a href="#" class="btn btn-primary">Reserve Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="ASSETS/hire-subaru.png" class="card-img-top" alt="Subaru">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Subaru</h5>
+                                    <p class="card-text">Auto | Petrol | 2</p>
+                                    <p class="card-text">KES 45,000 / day</p>
+                                    <a href="#" class="btn btn-primary">Reserve Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Explore section -->
+             
+
+            <!-- Explore Options Button -->
+            <div class="text-center mt-4">
+                <a href="#" class="btn btn-solid-primary">Explore Options +</a>
+            </div>
+        </div>
+    </section>
+     <section class="how-it-works">
+        <div class="container">
+            <h2 class="text-center mb-5">Otto Car Rental – How This Works</h2>
+            <div class="row">
+                <div class="col-md-3 col-sm-6">
+                    <div class="step-card">
+                        <i class="bi bi-car-front-fill step-icon"></i>
+                        <h3>Step 1: Select Car</h3>
+                        <p>Browse hundreds of options and choose the perfect ride for your trip.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="step-card">
+                        <i class="bi bi-person-check-fill step-icon"></i>
+                        <h3>Step 2: Verify Identity</h3>
+                        <p>Quick ID check to keep the platform safe and reliable.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="step-card">
+                        <i class="bi bi-credit-card-fill step-icon"></i>
+                        <h3>Step 3: Payment</h3>
+                        <p>Seamless checkout via MPESA or credit card.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="step-card">
+                        <i class="bi bi-check-circle-fill step-icon"></i>
+                        <h3>Step 4: Confirmation</h3>
+                        <p>Finalize the rental, sign the contract, and either pick up the car or meet your driver.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- More explore section -->
+       <section class="Explore-section">
+  <div class="Container">
+    <div class="row">
+      <!-- Left: Stats -->
+      <div class="col-md-6 stats">
+        <h2>Discover More</h2>
+        <div class="stat" data-target="40">Available Vehicles</div>
+        <div class="stat" data-target="15">Popular Routes</div>
+        <div class="stat" data-target="10">Seasonal Packages</div>
+        <div class="stat" data-target="63">Self-Drive Clients (%)</div>
+      </div>
+
+      <!-- Right: Programs -->
+      <div class="col-md-6 programs">
+        <h2>Explore Our Programs</h2>
+        <ul>
+          <li>Holiday Getaways</li>
+          <li>Corporate Packages</li>
+          <li>Weekend Drives</li>
+          <li>Custom Tours</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Car Scroll Section -->
+<section class="car-gallery-section py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="car-card">
+          <div class="image-container">
+            <img src="ASSETS/side 2.jpg" alt="Blue Sedan">
+            <div class="hover-text">View Similar</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="car-card">
+          <div class="image-container">
+            <img src="ASSETS/side 1.jpg" alt="Silver Hatchback">
+            <div class="hover-text">View Similar</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="car-card">
+          <div class="image-container">
+            <img src="ASSETS/side 3.jpg" alt="Green Compact">
+            <div class="hover-text">View Similar</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="car-card">
+          <div class="image-container">
+            <img src="ASSETS/side 4.png" alt="Silver SUV">
+            <div class="hover-text">View Similar</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Footer -->
+<section id="footer" class="car-footer py-5">
+  <div class="container">
+    <div class="row">
+      <!-- Logo & Brand Message -->
+      <!-- Footer Logo -->
+<div class="col-md-3 text-center text-md-start">
+    <img src="ASSETS/navlogo.png" alt="Logo" class="footer-logo img-fluid mb-3">
+    <p>
+        Drive your journey with Mavericks. Reliable rentals, flexible plans, and a team that moves with you—wherever you're headed.
+    </p>
+</div>
+
+      <!-- Services -->
+      <div class="col-md-3">
+        <h2 class="footer-heading">Services</h2>
+        <p>Self-Drive & Chauffeur Options</p>
+        <p>Airport Transfers</p>
+        <p>Weekend Getaways</p>
+        <p>Corporate Packages</p>
+      </div>
+
+      <!-- Quick Contact -->
+      <div class="col-md-3">
+        <h2 class="footer-heading">Quick Contact</h2>
+        <p><i class="bi bi-telephone-fill"></i> +254 112 129 347</p>
+        <p><i class="bi bi-envelope-fill"></i> Otoobookings@co.ke</p>
+        <p><i class="bi bi-geo-alt-fill"></i> Syokimau, Nairobi</p>
+      </div>
+
+      <!-- Social Links -->
+      <div class="col-md-3">
+        <h2 class="footer-heading">Follow Us</h2>
+        <p><i class="bi bi-facebook"></i>Ottoo cars</p>
+        <p><i class="bi bi-instagram"></i> Otoocars.ke</p>
+        <p><i class="bi bi-whatsapp"></i> Chat with us</p>
+      </div>
+    </div>
+    <hr>
+          <p class="copyright"> Designed by Devced</p>
+  </div>
+</section>
+   <script>
+    const rangeInput = document.getElementById('priceRange');
+    const rangeValue = document.getElementById('rangeValue');
+
+    rangeInput.addEventListener('input', () => {
+        const value = rangeInput.value;
+        rangeValue.textContent = `Selected: KSH ${value} - KSH ${value * 4}`;
+    });
+</script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
